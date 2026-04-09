@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "daftar",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "0cff74ab-e79d-4597-9651-24e1c7b5b592",
+			"database_name": "daftar"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
